@@ -1,5 +1,8 @@
 ;; -*- lexical-binding: t; -*-
 
+;keep time in English
+(setq system-time-locale "C")
+
 (add-to-list 'load-path (expand-file-name "lisp" user-emacs-directory))
 (require 'init-prot)
 
