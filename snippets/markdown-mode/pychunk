@@ -1,8 +1,0 @@
-# -*- mode: snippet -*-
-# name: python chunk
-# key: py
-# --
-
-```{'"python"'}
-$0
-```
