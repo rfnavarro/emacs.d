@@ -25,7 +25,8 @@
 ;prot code
 
 
-
+;miniconda
+(require 'init-conda)
 
 (require 'init-magit)
 
