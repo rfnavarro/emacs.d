@@ -36,5 +36,5 @@
 
 ;;statistics
 (require 'init-ess)
-
+(require 'init-stan)
 

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (use-package stan-mode
   :ensure t
   :mode ("\\.stan\\'" . stan-mode)
