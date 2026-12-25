@@ -68,18 +68,5 @@
   ;; Automatically rename Denote buffers using the `denote-rename-buffer-format'.
   (denote-rename-buffer-mode 1))
 
-  ;;  Task states: TODO (you), WAITING (client/third party), DONE (closed)
-  (setq org-todo-keywords
-  '((sequence "TODO(t)" "WAITING(w)" "|" "DONE(d)" "CANCEL(c)"  )))
-
-; mark DONE as CLOSED
-(setq org-log-done 'time)
-
-(with-eval-after-load 'org
-  (set-face-attribute 'org-level-1 nil :height 2.0 :weight 'bold)
-  (set-face-attribute 'org-level-2 nil :height 1.5 :weight 'bold)
-  (set-face-attribute 'org-level-3 nil :height 1.0)
-  (set-face-attribute 'org-level-4 nil :height 1.0))
-
 ;; "|" a la izquierda es pendiente a la derecha es listo
 (provide 'init-denote)

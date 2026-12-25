@@ -17,7 +17,6 @@
 (setq frame-resize-pixelwise t
       frame-inhibit-implied-resize 'force)
 
-
 ;prevent emacs from creating backup files
 (setq make-backup-files nil)
 (setq backup-inhibited nil) ; Not sure if needed, given `make-backup-files'
@@ -34,8 +33,9 @@
 ;; First Homework Denote
 (require 'init-denote)
 
-
 ;;statistics
 (require 'init-ess)
 (require 'init-stan)
 
+;org
+(require 'init-org)
