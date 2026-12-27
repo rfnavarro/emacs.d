@@ -24,7 +24,6 @@
 (setq auto-save-default nil)
 ;prot code
 
-
 ;miniconda
 (require 'init-conda)
 
@@ -39,3 +38,13 @@
 
 ;org
 (require 'init-org)
+
+;mac setup
+
+(require 'init-mac)
+
+;; Write changes to the bookmark file as soon as 1 modification is
+  ;; made (addition or deletion).  Otherwise Emacs will only save the
+  ;; bookmarks when it closes, which may never happen properly
+  ;; (e.g. power failure).
+  (setq bookmark-save-flag 1) 

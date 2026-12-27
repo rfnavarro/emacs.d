@@ -66,13 +66,28 @@ The DWIM behaviour of this command is as follows:
 
 (let ((mono-spaced-font "Monospace")
       (proportionately-spaced-font "Sans"))
-  (set-face-attribute 'default nil :family mono-spaced-font :height 160)
+  (set-face-attribute 'default nil :family mono-spaced-font :height 150)
   (set-face-attribute 'fixed-pitch nil :family mono-spaced-font :height 1.0)
   (set-face-attribute 'variable-pitch nil :family proportionately-spaced-font :height 1.0))
 
 (use-package modus-themes
   :ensure t
-  :config
+  :config ;Protesilaos config for agenda letter size/ all headings :)
+  (setq modus-themes-headings ; read the manual's entry of the doc string
+      '((0 . (variable-pitch light 1.9))
+        (1 . (variable-pitch light 1.8))
+        (2 . (variable-pitch regular 1.7))
+        (3 . (variable-pitch regular 1.6))
+        (4 . (variable-pitch regular 1.5))
+        (5 . (variable-pitch 1.4)) ; absence of weight means `bold'
+        (6 . (variable-pitch 1.3))
+        (7 . (variable-pitch 1.2))
+        (agenda-date . (semilight 1.5))
+        (agenda-structure . (variable-pitch light 1.9))
+        (t . (variable-pitch 1.1))))
+  (setq modus-vivendi-tinted-palette-overrides
+        '((fg-heading-1 green-cooler)
+          (fg-heading-2 magenta-cooler)))
   (load-theme 'modus-vivendi-tinted :no-confirm-loading))
 
 ;; Remember to do M-x and run `nerd-icons-install-fonts' to get the
