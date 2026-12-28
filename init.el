@@ -41,7 +41,7 @@
 
 ;mac setup
 
-(require 'init-mac)
+;(require 'init-mac)
 
 ;; Write changes to the bookmark file as soon as 1 modification is
   ;; made (addition or deletion).  Otherwise Emacs will only save the
