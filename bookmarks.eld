@@ -2,12 +2,18 @@
 ;;; This format is meant to be slightly human-readable;
 ;;; nevertheless, you probably don't want to edit it.
 ;;; -*- End Of Bookmark File Format Version Stamp -*-
-(("20261227T101802--emacs__emacs.org"
-  (filename . "~/Github/notes/20261227T101802--emacs__emacs.org")
-  (front-context-string . "#+title:      Em")
-  (rear-context-string)
-  (position . 1)
-  (last-modified 27441 11659 767579 0))
+(("notes"
+  (filename . "~/Github/notes/")
+  (front-context-string . "20261213T165653-")
+  (rear-context-string . "50 Dec 22 14:40 ")
+  (position . 188)
+  (last-modified 27443 60771 64928 900000))
+("20261227T101802--emacs__emacs.org"
+ (filename . "~/Github/notes/20261227T101802--emacs__emacs.org")
+ (front-context-string . "#+title:      Em")
+ (rear-context-string)
+ (position . 1)
+ (last-modified 27441 11659 767579 0))
 ("init-mac.el"
  (filename . "~/.emacs.d/lisp/init-mac.el")
  (front-context-string)
