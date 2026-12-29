@@ -6,6 +6,7 @@
 !.gitignore
 !README*
 !*.el
+!*.eld
 !*.org
 !snippets/**
 # Carpetas generadas (algunas contienen .el)
