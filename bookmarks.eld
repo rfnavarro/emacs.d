@@ -2,12 +2,18 @@
 ;;; This format is meant to be slightly human-readable;
 ;;; nevertheless, you probably don't want to edit it.
 ;;; -*- End Of Bookmark File Format Version Stamp -*-
-(("notes"
-  (filename . "~/Github/notes/")
-  (front-context-string . "20261213T165653-")
-  (rear-context-string . "50 Dec 22 14:40 ")
-  (position . 188)
-  (last-modified 27443 60771 64928 900000))
+(("EuroGames"
+  (filename . "~/Github/EuroGames/")
+  (front-context-string . ".DS_Store\n  drwx")
+  (rear-context-string . "48 Dec 25 12:40 ")
+  (position . 190)
+  (last-modified 27445 6067 289962 0))
+("notes"
+ (filename . "~/Github/notes/")
+ (front-context-string . "20261213T165653-")
+ (rear-context-string . "50 Dec 22 14:40 ")
+ (position . 188)
+ (last-modified 27443 60771 64928 900000))
 ("20261227T101802--emacs__emacs.org"
  (filename . "~/Github/notes/20261227T101802--emacs__emacs.org")
  (front-context-string . "#+title:      Em")
